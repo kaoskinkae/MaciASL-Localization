@@ -1,6 +1,6 @@
 # MaciASL 1.6.5 en castellano
 
-[Descargar el ZIP de idioma](https://github.com/kaoskinkae/MaciASL-es/releases/download/es-1.6.5-r1/MaciASL-1.6.5-es-standalone.zip) · [Aplicación original de Acidanthera](https://github.com/acidanthera/MaciASL/releases/tag/1.6.5)
+[Descargar el ZIP de idioma](https://github.com/kaoskinkae/MaciASL-Localization/releases/download/es-1.6.5-r1/MaciASL-1.6.5.zip) · [Aplicación original de Acidanthera](https://github.com/acidanthera/MaciASL/releases/tag/1.6.5)
 
 1. Cierra MaciASL. En Finder, selecciona la aplicación y pulsa ⌘D para crear una copia de prueba. Conserva el original.
 2. Descomprime el ZIP. Obtendrás la carpeta `es.lproj` con cinco archivos de texto.

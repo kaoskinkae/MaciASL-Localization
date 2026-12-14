@@ -1,8 +1,8 @@
-# MaciASL 1.6.5 · Spanish localization
+# MaciASL
 
 **[Acidanthera](https://github.com/acidanthera/MaciASL)** maintains MaciASL, based on the [original work by phpdev32](https://sourceforge.net/projects/maciasl/). Spanish translation and review by [kaoskinkae](https://github.com/kaoskinkae).
 
-[Download the Spanish language pack](https://github.com/kaoskinkae/MaciASL-es/releases/download/es-1.6.5-r1/MaciASL-1.6.5-es-standalone.zip) · [Instrucciones en castellano](INSTALACION.md) · [Review the proposal](https://github.com/acidanthera/MaciASL/pull/21)
+[Release 1.6.5](https://github.com/kaoskinkae/MaciASL-Localization/releases/tag/es-1.6.5-r1) · [Download ZIP](https://github.com/kaoskinkae/MaciASL-Localization/releases/download/es-1.6.5-r1/MaciASL-1.6.5.zip) · [Instrucciones en castellano](INSTALACION.md) · [Review the proposal](https://github.com/acidanthera/MaciASL/pull/21)
 
 This independent language pack contains five editable UTF-8 files for **MaciASL 1.6.5**. The app and compiler remain available from the maintainers. The upstream proposal is pending review. Use the separate ZIP for the current unmodified version of MaciASL.
 
@@ -29,7 +29,7 @@ The original Spanish translation already covered all 210 keys. The proposed revi
 
 Compared with Xcode 26.5 Interface Builder exports and the English runtime strings. All keys match and the four localized XIBs compiled. These checks cover resource tables only. Text embedded in source code, compiler diagnostics and third-party components can still appear in English. Full interactive testing is pending.
 
-[Review the editable Spanish files](es.lproj) · [Report a translation issue](https://github.com/kaoskinkae/MaciASL-es/issues) · [GPL v3](LICENSE.txt)
+[Review the editable Spanish files](es.lproj) · [Report a translation issue](https://github.com/kaoskinkae/MaciASL-Localization/issues) · [GPL v3](LICENSE.txt)
 
 ## All 15 official releases
 
